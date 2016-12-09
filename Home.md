@@ -11,7 +11,7 @@
 </body>
 ```
 
-说明
+### main and .main-content
 * 上述结构中`main`和`.main-content`是必须的，这是用来放页面主要内容的
 * `main`的最小高度是整个屏幕
 
