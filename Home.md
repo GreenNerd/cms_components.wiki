@@ -12,7 +12,8 @@
 ```
 
 说明
-上述结构中main和.main-content是必须的，这是用来放页面主要内容的
+* 上述结构中`main`和`.main-content`是必须的，这是用来放页面主要内容的
+* `main`的最小高度是整个屏幕
 
 ### header and footer
 * 都是可选的，如果存在，则需要在`main`上添加上相应的`class`，如`header`存在，则`main`上需要有`with-header`类
@@ -21,3 +22,4 @@
 
 ### .sticky-footer
 * 可选的，它的存在与否对.main-content不构成任何影响
+* 它是页面内紧跟内容后面或紧贴屏幕下边缘内容（当`.main-content`的内容的高度+`.sticky-footer`的内容的高度小于`main`的高度时，`.sticky-footer`紧贴`main`的下边缘，否则`.sticky-footer`紧跟`.main-content`后面）的容器，比如`copyright`这类内容。
